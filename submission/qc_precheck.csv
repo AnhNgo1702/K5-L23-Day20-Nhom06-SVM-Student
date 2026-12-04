@@ -1,0 +1,65 @@
+﻿label_id,clip,frame,track_id,label,ket_qua,qc_code,rule_id,note,cach_kiem
+PC-01,clip_084,25,0,traffic_light,đạt,,,đèn xanh khớp color=green; hộp gồm cả ô vuông cạnh đèn,Kiểm tự động; chưa có người xác nhận
+PC-02,clip_084,25,1,traffic_light,nghi lỗi,,R-LIGHT-01,"color=yellow từ f10 đến f49 nhưng ảnh f10,25,40,49 đều xanh",Kiểm tự động; chưa có người xác nhận
+PC-03,clip_084,8,3,traffic_light,cần xem CVAT,,R-TRK-01,"f16 hộp chỉ còn trên đồng hồ đếm ngược, f0-8 ôm cả hộp đèn",Kiểm tự động; chưa có người xác nhận
+PC-04,clip_084,25,4,traffic_sign,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-05,clip_084,25,6,traffic_sign,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-06,clip_084,25,7,traffic_sign,đạt,,R-SIGN-01,biển phụ có hộp riêng,Kiểm tự động; chưa có người xác nhận
+PC-07,clip_084,2,8,lane,cần xem CVAT,,R-LANE-01,đường vẽ trên dải nhạt chéo cạnh vạch trắng rõ; chưa chắc đó là vạch,Kiểm tự động; chưa có người xác nhận
+PC-08,clip_084,6,10,traffic_light,cần xem CVAT,,R-LIGHT-01,"đỏ sáng ở f1 và f11, tối ở f6; cả track để unknown (EC-02)",Kiểm tự động; chưa có người xác nhận
+PC-09,clip_084,13,11,traffic_sign,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-10,clip_084,25,13,traffic_light,nghi lỗi,QCV-24,R-TRK-02,"f24-25 hộp nằm trên cửa kính ô tô che đèn, không bật occluded (0/45 frame); cần xem toàn đoạn bị che để chọn R-TRK-02 hay R-TRK-03",Kiểm tự động; chưa có người xác nhận
+PC-11,clip_084,46,14,traffic_light,nghi lỗi,,R-LIGHT-01,"đèn đỏ nhìn rõ f43-48 nhưng color=unknown; cảnh báo QCV-21 của tool ở track này là do máy quay xoay, không phải đổi ID",Kiểm tự động; chưa có người xác nhận
+PC-12,clip_084,6,16,crosswalk,cần xem CVAT,QCV-23,,polygon phủ đúng vạch ở f6; tool báo nhảy hình f1-11,Kiểm tự động; chưa có người xác nhận
+PC-13,clip_084,45,17,crosswalk,cần xem CVAT,QCV-23,,polygon dẹt trên vạch ở xa; tool báo nhảy hình,Kiểm tự động; chưa có người xác nhận
+PC-14,clip_089,12,0,traffic_sign,nghi lỗi,,,"bảng xanh dài giữa dãy biển hiệu, có vẻ là bảng quảng cáo, không phải biển báo",Kiểm tự động; chưa có người xác nhận
+PC-15,clip_089,1,1,lane,nghi lỗi,,,vạch vàng đôi nhưng gán color=white kind=single,Kiểm tự động; chưa có người xác nhận
+PC-16,clip_089,22,3,lane,nghi lỗi,,R-TRK-01,"f10 đường nằm trên vạch vàng, f22-34 nằm trên vạch mép trắng sát bó vỉa; color=white",Kiểm tự động; chưa có người xác nhận
+PC-17,clip_089,15,4,road_curb,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-18,clip_089,26,6,lane,cần xem CVAT,,R-LANE-01,"vệt sơn mờ, chưa rõ là vạch làn",Kiểm tự động; chưa có người xác nhận
+PC-19,clip_089,21,7,road_curb,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-20,clip_089,26,8,lane,nghi lỗi,,,đường vẽ dọc thân mũi tên chỉ hướng; guideline mục 1 không gán road_arrow,Kiểm tự động; chưa có người xác nhận
+PC-21,clip_089,29,10,road_curb,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-22,clip_089,36,11,lane,nghi lỗi,,,f34 và f38 đường gấp khúc cắt qua hình sơn trên mặt đường,Kiểm tự động; chưa có người xác nhận
+PC-23,clip_089,39,13,lane,đạt,,,lệch nhẹ khỏi tâm vạch,Kiểm tự động; chưa có người xác nhận
+PC-24,clip_089,45,14,lane,cần xem CVAT,,R-LANE-01,vạch mờ đứt quãng nhưng style=solid,Kiểm tự động; chưa có người xác nhận
+PC-25,clip_089,47,16,road_curb,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-26,clip_089,47,17,road_curb,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-27,clip_157,1,0,traffic_sign,nghi lỗi,,,"biển cấm dừng và đỗ xe nhưng group=other, nên là prohibitory; guideline v0 chưa có Rule ID cho giá trị group",Kiểm tự động; chưa có người xác nhận
+PC-28,clip_157,8,2,lane,cần xem CVAT,,R-TRK-02,"f16 đường chạy vào vùng dưới ô tô che, không bật occluded",Kiểm tự động; chưa có người xác nhận
+PC-29,clip_157,8,4,road_curb,cần xem CVAT,,R-TRK-02,f16 đường chạy vào vùng dưới ô tô che,Kiểm tự động; chưa có người xác nhận
+PC-30,clip_157,22,6,road_curb,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-31,clip_157,19,7,lane,cần xem CVAT,,R-LANE-01,"vạch ngắn, có thể là vạch đứt nhưng style=solid",Kiểm tự động; chưa có người xác nhận
+PC-32,clip_157,25,9,lane,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-33,clip_157,26,11,lane,cần xem CVAT,,R-LANE-01,"đoạn vạch có đầu cuối rõ, có thể là vạch đứt nhưng style=solid",Kiểm tự động; chưa có người xác nhận
+PC-34,clip_157,29,13,lane,nghi lỗi,QCV-21,R-TRK-01,"cùng một vạch mép bị tách nhiều ID nối tiếp (#9, #13)",Kiểm tự động; chưa có người xác nhận
+PC-35,clip_157,37,15,road_curb,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-36,clip_157,36,16,lane,nghi lỗi,QCV-21,R-TRK-01,f36-38 cùng một vạch mép mang hai ID #16 và #18,Kiểm tự động; chưa có người xác nhận
+PC-37,clip_157,38,18,lane,nghi lỗi,QCV-21,R-TRK-01,f36-38 cùng một vạch mép mang hai ID #16 và #18,Kiểm tự động; chưa có người xác nhận
+PC-38,clip_157,49,20,lane,nghi lỗi,QCV-24,R-TRK-04,"track 2 frame (f48-49), dưới 3 frame",Kiểm tự động; chưa có người xác nhận
+PC-39,clip_157,49,22,road_curb,nghi lỗi,QCV-24,R-TRK-04,"track 2 frame (f48-49), dưới 3 frame",Kiểm tự động; chưa có người xác nhận
+PC-40,clip_226,8,0,lane,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-41,clip_226,16,1,lane,đạt,QCV-23,,"hình khớp ở f16; tool báo nhảy ở f1-4, f21-32",Kiểm tự động; chưa có người xác nhận
+PC-42,clip_226,2,2,lane,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-43,clip_226,15,3,road_curb,đạt,QCV-23,,"hình khớp ở f15; tool báo nhảy ở f1-2, f23-30",Kiểm tự động; chưa có người xác nhận
+PC-44,clip_226,4,4,road_curb,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-45,clip_226,15,5,road_curb,nghi lỗi,,R-TRK-02,"f14 và f16 đường nằm trên mép; f15 xe máy che, nội suy đúng nhưng thiếu occluded",Kiểm tự động; chưa có người xác nhận
+PC-46,clip_226,20,6,lane,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-47,clip_226,43,7,road_curb,đạt,,,,Kiểm tự động; chưa có người xác nhận
+PC-48,clip_226,46,8,crosswalk,cần xem CVAT,QCV-23,,polygon 4 đỉnh chỉ ôm một phần vạch; tool báo nhảy hình f43-49,Kiểm tự động; chưa có người xác nhận
+PC-49,clip_226,45,9,road_curb,cần xem CVAT,,,"f44 và f46 có đường dài hơn theo mép nền, f45 rất ngắn; chưa rõ có bó vỉa thấp",Kiểm tự động; chưa có người xác nhận
+PC-50,clip_226,48,10,lane,cần xem CVAT,,R-LANE-01,"đường chạy sát mép vỉa hè, chưa rõ vạch sơn hay bó vỉa",Kiểm tự động; chưa có người xác nhận
+PC-51,clip_226,49,11,road_curb,nghi lỗi,QCV-24,R-TRK-04,"track 2 frame (f48-49), dưới 3 frame",Kiểm tự động; chưa có người xác nhận
+PC-52,clip_354,25,0,traffic_light,cần xem CVAT,,R-LIGHT-01,"hộp ôm ô đỏ (có thể là đồng hồ đếm ngược), color=unknown dù thấy đỏ",Kiểm tự động; chưa có người xác nhận
+PC-53,clip_354,18,1,traffic_light,nghi lỗi,QCV-21,R-TRK-01,trùng với #5 trên cùng vật thể f15-36; vật là mặt sau hộp đèn ở mép khung (EC-04),Kiểm tự động; chưa có người xác nhận
+PC-54,clip_354,18,3,traffic_light,nghi lỗi,QCV-21,R-TRK-01,nằm trong hộp #5 ở f15-36,Kiểm tự động; chưa có người xác nhận
+PC-55,clip_354,1,4,traffic_light,nghi lỗi,,R-LIGHT-01,đèn đỏ sáng rõ nhưng color=unknown,Kiểm tự động; chưa có người xác nhận
+PC-56,clip_354,32,5,traffic_light,nghi lỗi,QCV-21,R-TRK-01,một hộp gộp hai đĩa đã có ID #1 và #3 ở f15-36,Kiểm tự động; chưa có người xác nhận
+PC-57,clip_354,39,7,traffic_light,nghi lỗi,,R-LIGHT-01,"cùng vị trí với #4, đỏ nhưng unknown; kiểm thêm khoảng hở f3-27 (R-TRK-02/03)",Kiểm tự động; chưa có người xác nhận
+PC-58,clip_354,2,8,road_curb,đạt,,,mép vỉa xa,Kiểm tự động; chưa có người xác nhận
+PC-59,clip_354,25,9,road_curb,cần xem CVAT,,,"f0 và f25 khớp mép đảo, f49 đường gấp khúc",Kiểm tự động; chưa có người xác nhận
+PC-60,clip_354,22,11,lane,cần xem CVAT,,R-LANE-01,vệt sơn mờ giữa giao lộ,Kiểm tự động; chưa có người xác nhận
+PC-61,clip_354,26,12,lane,nghi lỗi,,,"đoạn 40x9 px trên mặt đường cạnh đảo, không thấy vạch",Kiểm tự động; chưa có người xác nhận
+PC-62,clip_354,26,13,road_curb,cần xem CVAT,,,"đoạn mép ở xa, nhỏ; ảnh 3 frame chưa đủ để kết luận",Kiểm tự động; chưa có người xác nhận
+PC-63,clip_354,47,15,road_curb,đạt,,,"mép vỉa xa, tối",Kiểm tự động; chưa có người xác nhận
+PC-64,clip_354,47,16,road_curb,cần xem CVAT,,,"đoạn mép ở xa, nhỏ; ảnh 3 frame chưa đủ để kết luận",Kiểm tự động; chưa có người xác nhận
