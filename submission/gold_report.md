@@ -4,4 +4,4 @@ Chưa tạo được: chưa có bản team-gold, chưa có 2 bản v1 độc l�
 
 Không có điểm F1, kappa hay điểm /15.
 
-Trạng thái phát hành: ⏸ Hold.
+Trạng thái phát hành: ↻ Rework (theo qc2_sheet.csv kiểm tự động: 10/33 lỗi chính).

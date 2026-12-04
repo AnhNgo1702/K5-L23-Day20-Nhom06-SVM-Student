@@ -12,27 +12,27 @@ Câu hỏi:
 ### @Duongbotroll (Dương)
 1. Chưa có giá trị để so: overlap clip_086 mới có 1/2 bản v0 và 0/2 bản v1.
 2. R-TRK-02 khi đèn bị ô tô che: clip_084 f24 track #13 (EC-06).
-3. Hold: 0/60 nhãn QC được kiểm, 0 bản team-gold, 0/3 CR được duyệt.
+3. Rework: kiểm tự động 33 nhãn (< 60), 10 lỗi chính = 30,3% > 5%; chưa có người xác nhận.
 
 ### @AnhNgo1702 (Trí Anh)
 1. Chưa có giá trị để so: overlap clip_086 mới có 1/2 bản v0 và 0/2 bản v1.
 2. R-LIGHT-01 khi đèn tối giữa hai frame sáng đỏ: clip_084 f6 track #10 (EC-02).
-3. Hold: 0/60 nhãn QC được kiểm, 0 bản team-gold, 0/3 CR được duyệt.
+3. Rework: kiểm tự động 33 nhãn (< 60), 10 lỗi chính = 30,3% > 5%; chưa có người xác nhận.
 
 ### @trankhanhchii-20 (Chi)
 1. Chưa có giá trị để so: overlap clip_086 mới có 1/2 bản v0 và 0/2 bản v1.
 2. Đĩa nhìn từ mặt sau có gán không: clip_354 f18 track #1, #3, #5 (EC-04, CR-N06-02).
-3. Hold: 0/60 nhãn QC được kiểm, 0 bản team-gold, 0/3 CR được duyệt.
+3. Rework: kiểm tự động 33 nhãn (< 60), 10 lỗi chính = 30,3% > 5%; chưa có người xác nhận.
 
 ### @dungn201100-eng (Dũng)
 1. Chưa có giá trị để so: overlap clip_086 mới có 1/2 bản v0 và 0/2 bản v1.
 2. R-LANE-01 với vạch mờ: clip_089 f45 track #14 (EC-01, CR-N06-01).
-3. Hold: 0/60 nhãn QC được kiểm, 0 bản team-gold, 0/3 CR được duyệt.
+3. Rework: kiểm tự động 33 nhãn (< 60), 10 lỗi chính = 30,3% > 5%; chưa có người xác nhận.
 
 ### @vuomg (Vương)
 1. Chưa có giá trị để so: overlap clip_086 mới có 1/2 bản v0 và 0/2 bản v1.
 2. R-LANE-01 với vạch mờ: clip_089 f45 track #14 (EC-01, CR-N06-01).
-3. Hold: 0/60 nhãn QC được kiểm, 0 bản team-gold, 0/3 CR được duyệt.
+3. Rework: kiểm tự động 33 nhãn (< 60), 10 lỗi chính = 30,3% > 5%; chưa có người xác nhận.
 
 ## Retro nhóm (3 điểm)
 
