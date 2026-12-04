@@ -1,0 +1,6 @@
+ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
+EC-01,,,Vạch lane mờ/bị bào mòn: có gán lane không,gán nếu thấy ≥ 50% chiều dài / bỏ qua,,R-LANE-01,,mở
+EC-02,,,Đèn LED nhấp nháy: 1 frame tối giữa chuỗi đỏ,off / giữ red / unknown,,R-LIGHT-01,,mở
+EC-03,,,Xe chuyển làn chậm: frame đổi position L1→R1,frame bánh xe chạm vạch / frame xe qua hẳn vạch,,R-LANE-01,,mở
+EC-04,,,Biển báo nhìn nghiêng hoặc mặt sau,gán group other / bỏ qua,,R-SIGN-01,,mở
+EC-05,,,Crosswalk chỉ thấy một phần ở mép dưới khung,bắt đầu track khi thấy ≥ 2 vạch / khi thấy cả polygon,,R-TRK-04,,mở
