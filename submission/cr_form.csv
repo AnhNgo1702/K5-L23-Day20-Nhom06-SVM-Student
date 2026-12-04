@@ -1,0 +1,4 @@
+cr_id,team,proposer,evidence,rule_id,current_rule,problem,proposed_rule,impact,status,coach_note
+CR-N06-01,N06,,clip_089 f45 track #14 (EC-01),R-LANE-01,v0 chưa nói vạch mờ đến mức nào thì gán,Người gán có thể gán hoặc bỏ cùng một vạch mờ,Gán lane khi còn thấy ≥ 50% chiều dài đoạn vạch; thấp hơn thì không gán,Đổi số track lane trên đoạn vạch mòn,chưa gửi,
+CR-N06-02,N06,,clip_354 f18 track #1 #3 #5 (EC-04),R-SIGN-01,v0 chưa nói về mặt sau đèn hoặc biển,"Một đĩa mặt sau bị gán đèn, có hộp chồng nhau f15-36","Không gán đèn hoặc biển chỉ thấy mặt sau, không đọc được mặt tín hiệu",Bỏ các track mặt sau; giảm hộp trùng,chưa gửi,
+CR-N06-03,N06,,clip_354 f25 track #0 (EC-07),R-LIGHT-01,v0 chưa nói đồng hồ đếm ngược có phải traffic_light không,Ô đếm ngược được gán như đèn với color=unknown,Không gán riêng đồng hồ đếm ngược; chỉ gán hộp đèn tín hiệu,Đổi số track traffic_light ở giao lộ có đếm ngược,chưa gửi,

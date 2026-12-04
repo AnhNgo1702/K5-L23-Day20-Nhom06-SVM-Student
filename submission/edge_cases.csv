@@ -1,6 +1,8 @@
 ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
-EC-01,,,Vạch lane mờ/bị bào mòn: có gán lane không,gán nếu thấy ≥ 50% chiều dài / bỏ qua,,R-LANE-01,,mở
+EC-01,clip_089,45,"Vạch lane mờ, bào mòn, đứt quãng (track #14): có gán lane không",gán nếu thấy ≥ 50% chiều dài / bỏ qua,B,R-LANE-01,CR-N06-01,mở
 EC-02,,,Đèn LED nhấp nháy: 1 frame tối giữa chuỗi đỏ,off / giữ red / unknown,,R-LIGHT-01,,mở
 EC-03,,,Xe chuyển làn chậm: frame đổi position L1→R1,frame bánh xe chạm vạch / frame xe qua hẳn vạch,,R-LANE-01,,mở
-EC-04,,,Biển báo nhìn nghiêng hoặc mặt sau,gán group other / bỏ qua,,R-SIGN-01,,mở
-EC-05,,,Crosswalk chỉ thấy một phần ở mép dưới khung,bắt đầu track khi thấy ≥ 2 vạch / khi thấy cả polygon,,R-TRK-04,,mở
+EC-04,clip_354,18,"Đĩa tròn nhìn từ mặt sau ở mép trái khung, đang gán traffic_light (track #1, #3, #5)",gán / bỏ qua,B,R-SIGN-01,CR-N06-02,mở
+EC-05,clip_226,42,Crosswalk mới thấy một phần ở mép phải khung (track #8),bắt đầu track khi thấy ≥ 2 vạch / khi thấy cả polygon,B,R-TRK-04,,mở
+EC-06,clip_084,24,"Đèn bị ô tô che, hộp track #13 nằm trên cửa kính, không bật occluded",giữ ID và bật occluded / kết thúc track,A,R-TRK-02,,mở
+EC-07,clip_354,25,"Ô đỏ đếm ngược trên cần đèn được gán traffic_light, color=unknown (track #0)",gán traffic_light / bỏ qua đồng hồ đếm ngược,B,R-LIGHT-01,CR-N06-03,mở
