@@ -10,35 +10,35 @@ Câu hỏi:
 3. Nhóm quyết định Release, Hold hay Rework? Dẫn cỡ mẫu và số liệu QC giải thích quyết định.
 
 ### @Duongbotroll (Dương)
-1. Chưa so được v0 → v1: v0 có F1 gộp 0,71, 0 ID switch (2/2 bản), v1 có 0/2 bản.
+1. F1 traffic_sign đổi rõ nhất: v0 0,00 → v1 0,86; road_curb 0,67 → 1,00; F1 gộp 0,71 → 0,94.
 2. R-TRK-02 khi đèn bị ô tô che: clip_084 f24 track #13 (EC-06).
-3. Rework: kiểm tự động 64 nhãn trên 7/7 clip, 15 lỗi chính = 23,4% > 5%; chưa có người xác nhận.
+3. Rework: kiểm tự động 64 nhãn trên 7/7 clip, 15 lỗi chính = 23,4% > 5%.
 
 ### @AnhNgo1702 (Trí Anh)
-1. Chưa so được v0 → v1: v0 có F1 gộp 0,71, 0 ID switch (2/2 bản), v1 có 0/2 bản.
+1. F1 traffic_sign đổi rõ nhất: v0 0,00 → v1 0,86; road_curb 0,67 → 1,00; F1 gộp 0,71 → 0,94.
 2. R-LIGHT-01 khi đèn tối giữa hai frame sáng đỏ: clip_084 f6 track #10 (EC-02).
-3. Rework: kiểm tự động 64 nhãn trên 7/7 clip, 15 lỗi chính = 23,4% > 5%; chưa có người xác nhận.
+3. Rework: kiểm tự động 64 nhãn trên 7/7 clip, 15 lỗi chính = 23,4% > 5%.
 
 ### @trankhanhchii-20 (Chi)
-1. Chưa so được v0 → v1: v0 có F1 gộp 0,71, 0 ID switch (2/2 bản), v1 có 0/2 bản.
+1. F1 traffic_sign đổi rõ nhất: v0 0,00 → v1 0,86; road_curb 0,67 → 1,00; F1 gộp 0,71 → 0,94.
 2. Đĩa nhìn từ mặt sau có gán không: clip_354 f18 track #1, #3, #5 (EC-04, CR-N06-02).
-3. Rework: kiểm tự động 64 nhãn trên 7/7 clip, 15 lỗi chính = 23,4% > 5%; chưa có người xác nhận.
+3. Rework: kiểm tự động 64 nhãn trên 7/7 clip, 15 lỗi chính = 23,4% > 5%.
 
 ### @dungn201100-eng (Dũng)
-1. Chưa so được v0 → v1: v0 có F1 gộp 0,71, 0 ID switch (2/2 bản), v1 có 0/2 bản.
+1. F1 traffic_sign đổi rõ nhất: v0 0,00 → v1 0,86; road_curb 0,67 → 1,00; F1 gộp 0,71 → 0,94.
 2. R-LANE-01 với vạch mờ: clip_089 f45 track #14 (EC-01, CR-N06-01).
-3. Rework: kiểm tự động 64 nhãn trên 7/7 clip, 15 lỗi chính = 23,4% > 5%; chưa có người xác nhận.
+3. Rework: kiểm tự động 64 nhãn trên 7/7 clip, 15 lỗi chính = 23,4% > 5%.
 
 ### @vuomg (Vương)
-1. Chưa so được v0 → v1: v0 có F1 gộp 0,71, 0 ID switch (2/2 bản), v1 có 0/2 bản.
+1. F1 traffic_sign đổi rõ nhất: v0 0,00 → v1 0,86; road_curb 0,67 → 1,00; F1 gộp 0,71 → 0,94.
 2. R-LANE-01 với vạch mờ: clip_089 f45 track #14 (EC-01, CR-N06-01).
-3. Rework: kiểm tự động 64 nhãn trên 7/7 clip, 15 lỗi chính = 23,4% > 5%; chưa có người xác nhận.
+3. Rework: kiểm tự động 64 nhãn trên 7/7 clip, 15 lỗi chính = 23,4% > 5%.
 
 ## Retro nhóm (3 điểm)
 
 1. Bước nào trong quy trình nhóm muốn giữ lại? Vì sao?
-   Chạy scrub trên XML trước khi nộp: 9/9 XML trên repo đã bỏ thông tin chủ task.
+   Chạy scrub trên XML trước khi nộp: 10/10 XML trên repo đã bỏ thông tin chủ task.
 2. Bước nào khiến nhóm mất thời gian hoặc bất đồng nhiều nhất? Nêu một tình huống cụ thể.
-   Hoàn tất overlap clip_086: bản v0 thứ hai về muộn, v1 còn 0/2 nên team-gold phải ghép từ hai bản v0; v0 lệch nhiều nhất ở traffic_sign (F1 0,00).
+   Thống nhất overlap clip_086: v0 lệch ở traffic_sign (F1 0,00) và road_curb (F1 0,67) vì một người gán biển, một người gán lề trái.
 3. Lần sau nhóm sẽ đổi việc gì và ai sẽ phụ trách?
    Mỗi annotator sửa thuộc tính mặc định của pre-label trước khi xuất (hiện 29/32 track lane ở 4 clip còn mặc định); hai người gán overlap nộp v0 trước khi gán clip riêng.

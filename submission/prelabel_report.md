@@ -18,11 +18,7 @@
 
 ## Track model bỏ sót
 
-0 track được bổ sung ở 4 clip.
-
-## Phạm vi
-
-Đo trên clip_089, clip_157, clip_226, clip_354. Accept là track giữ nguyên so với pre-label.
+0 track được bổ sung ở 4 clip. Accept là track giữ nguyên so với pre-label.
 
 ## Chi tiết từng track
 
