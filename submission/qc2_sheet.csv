@@ -26,9 +26,40 @@ QC-43,clip_226,15,3,road_curb,,,,no,Kiểm tự động; chưa có người xác
 QC-44,clip_226,4,4,road_curb,,,,no,Kiểm tự động; chưa có người xác nhận.
 QC-46,clip_226,20,6,lane,,,,no,Kiểm tự động; chưa có người xác nhận.
 QC-47,clip_226,43,7,road_curb,,,,no,Kiểm tự động; chưa có người xác nhận.
-QC-51,clip_226,49,11,road_curb,QCV-24,chính,R-TRK-04,no,"Kiểm tự động; chưa có người xác nhận. track 2 frame (f48-49), dưới 3 frame"
 QC-53,clip_354,18,1,traffic_light,QCV-21,chính,R-TRK-01,no,Kiểm tự động; chưa có người xác nhận. trùng với #5 trên cùng vật thể f15-36; vật là mặt sau hộp đèn ở mép khung (EC-04)
 QC-54,clip_354,18,3,traffic_light,QCV-21,chính,R-TRK-01,no,Kiểm tự động; chưa có người xác nhận. nằm trong hộp #5 ở f15-36
 QC-56,clip_354,32,5,traffic_light,QCV-21,chính,R-TRK-01,no,Kiểm tự động; chưa có người xác nhận. một hộp gộp hai đĩa đã có ID #1 và #3 ở f15-36
 QC-58,clip_354,2,8,road_curb,,,,no,Kiểm tự động; chưa có người xác nhận.
 QC-63,clip_354,47,15,road_curb,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-65,clip_004,25,0,lane,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-66,clip_004,25,2,road_curb,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-67,clip_004,45,1,road_curb,QCV-24,chính,R-TRK-02,no,Kiểm tự động; chưa có người xác nhận. xe máy và người che lề trái nhưng occluded chưa bật (occluded chỉ bật f10–f24)
+QC-68,clip_084,25,2,traffic_sign,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-69,clip_084,25,5,traffic_sign,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-71,clip_084,12,12,traffic_sign,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-72,clip_084,46,15,traffic_sign,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-74,clip_089,22,5,lane,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-75,clip_089,28,9,road_curb,QCV-21,chính,R-TRK-01,no,Kiểm tự động; chưa có người xác nhận. cùng một dải bó vỉa mang hai ID #9 và #10 tại f28
+QC-76,clip_089,39,12,road_curb,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-77,clip_089,47,15,lane,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-80,clip_157,10,5,road_curb,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-81,clip_157,27,8,lane,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-82,clip_157,35,10,road_curb,QCV-21,chính,R-TRK-01,no,Kiểm tự động; chưa có người xác nhận. cùng một dải bó vỉa mang hai ID #10 và #15 tại f35
+QC-85,clip_157,35,17,lane,QCV-21,chính,R-TRK-01,no,Kiểm tự động; chưa có người xác nhận. cùng một vạch mép mang hai ID #16 và #17 tại f35
+QC-86,clip_157,46,19,lane,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-87,clip_157,49,21,road_curb,QCV-24,chính,R-TRK-04,no,"Kiểm tự động; chưa có người xác nhận. track 2 frame (f48-49), dưới 3 frame"
+QC-89,clip_354,34,6,traffic_sign,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-90,clip_354,25,10,crosswalk,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-92,clip_004,3,2,road_curb,,,,no,Kiểm tự động; chưa có người xác nhận. frame thứ hai của track; đường bám bó vỉa phải
+QC-93,clip_004,45,2,road_curb,,,,no,Kiểm tự động; chưa có người xác nhận. frame thứ hai của track; đường bám bó vỉa phải
+QC-94,clip_084,49,2,traffic_sign,,,,no,Kiểm tự động; chưa có người xác nhận. frame thứ hai của track; hộp và group khớp
+QC-95,clip_084,49,5,traffic_sign,,,,no,Kiểm tự động; chưa có người xác nhận. frame thứ hai của track; hộp và group khớp
+QC-96,clip_089,34,12,road_curb,,,,no,Kiểm tự động; chưa có người xác nhận. frame thứ hai của track; đường bám dải bó vỉa
+QC-97,clip_157,48,21,road_curb,QCV-24,chính,R-TRK-04,no,"Kiểm tự động; chưa có người xác nhận. frame thứ hai của track; track 2 frame, dưới 3 frame"
+QC-98,clip_354,49,6,traffic_sign,,,,no,Kiểm tự động; chưa có người xác nhận. frame thứ hai của track; hộp khít
+QC-99,clip_354,49,10,crosswalk,,,,no,Kiểm tự động; chưa có người xác nhận. frame thứ hai của track; polygon ôm dải vạch đi bộ
+QC-45,clip_226,15,5,road_curb,,,,no,Kiểm tự động; chưa có người xác nhận. đã sửa sau QC lần đầu: occluded ở f15
+QC-100,clip_086,16,0,lane,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-101,clip_086,16,2,road_curb,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-102,clip_086,34,3,road_curb,,,,no,Kiểm tự động; chưa có người xác nhận.
+QC-103,clip_086,49,4,traffic_sign,,,,no,Kiểm tự động; chưa có người xác nhận.

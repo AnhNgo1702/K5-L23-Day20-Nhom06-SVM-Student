@@ -4,7 +4,7 @@
 
 - Nhóm tự tạo: YOLOE-26s-seg + BoT-SORT (traffic_light, traffic_sign, crosswalk) và Mask2Former Swin-L Mapillary Vistas (lane, road_curb, crosswalk).
 - Thuộc tính model không suy ra được được gán mặc định (lane: other/solid/white/single).
-- XML gốc và XML đã sửa: thư mục `prelabel/`. Số liệu tạo bằng `python -m svmlab.prelabel_acceptance`.
+- XML gốc và XML đã sửa: cặp clip_089 ở `prelabel/`, cặp clip_157, clip_226, clip_354 ở `prelabel/clip_khac/`. Số liệu tạo bằng `python -m svmlab.prelabel_acceptance`.
 
 ## Tỷ lệ theo track
 
@@ -12,9 +12,9 @@
 |---|---|---|---|---|---|
 | clip_089 | 19 | 18 (94.7%) | 0 (0.0%) | 1 (5.3%) | 0 |
 | clip_157 | 23 | 23 (100.0%) | 0 (0.0%) | 0 (0.0%) | 0 |
-| clip_226 | 12 | 11 (91.7%) | 1 (8.3%) | 0 (0.0%) | 0 |
+| clip_226 | 12 | 6 (50.0%) | 5 (41.7%) | 1 (8.3%) | 0 |
 | clip_354 | 17 | 16 (94.1%) | 1 (5.9%) | 0 (0.0%) | 0 |
-| **Tổng 4 clip** | 71 | 68 (95.8%) | 2 (2.8%) | 1 (1.4%) | 0 |
+| **Tổng 4 clip** | 71 | 63 (88.7%) | 6 (8.5%) | 2 (2.8%) | 0 |
 
 ## Track model bỏ sót
 
@@ -82,18 +82,18 @@
 
 | Trạng thái | Track model | Track đã sửa | Lớp | Lý do sửa |
 |---|---|---|---|---|
-| accept | 0 | 0 | lane | — |
-| accept | 1 | 1 | lane | — |
-| accept | 2 | 2 | lane | — |
+| edit | 0 | 0 | lane | thuộc tính |
+| edit | 1 | 1 | lane | thuộc tính |
+| edit | 2 | 2 | lane | thuộc tính |
 | accept | 3 | 3 | road_curb | — |
 | accept | 4 | 4 | road_curb | — |
-| accept | 5 | 5 | road_curb | — |
+| edit | 5 | 5 | road_curb | occluded |
 | accept | 6 | 6 | lane | — |
 | accept | 7 | 7 | road_curb | — |
 | edit | 8 | 8 | crosswalk | hình |
 | accept | 9 | 9 | road_curb | — |
 | accept | 10 | 10 | lane | — |
-| accept | 11 | 11 | road_curb | — |
+| delete | 11 | — | road_curb | — |
 
 ### clip_354
 
