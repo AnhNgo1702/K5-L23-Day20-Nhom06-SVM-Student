@@ -50,12 +50,12 @@ v0: 2/2 bản (số ở trên). v1: 0/2 bản, nên chưa có số v1 và chưa 
 
 ## Phân tích bất đồng
 
-Quan sát tự động trên ảnh; chưa có người xác nhận. Phân xử do vuomg quyết ngày 05/12/2026 và áp dụng vào team-gold; hai annotator chưa tham gia.
+Quan sát tự động trên ảnh; chưa có người xác nhận. Phân xử do vuomg quyết ngày 05/12/2026 và áp dụng vào team-gold (ghép bằng script, nạp vào task CVAT riêng 59, chỉnh cờ occluded trong CVAT, export lại); vuomg chưa xác nhận bằng mắt các thay đổi cờ; hai annotator chưa tham gia.
 
 | # | Clip/frame | Lớp, track | Lệch | Nguyên nhân nhìn thấy trên ảnh | Rule | Phân xử (team-gold) |
 |---|---|---|---|---|---|---|
-| 1 | clip_086 f0–f49 (rõ ở f0, f40, f49) | traffic_sign, anh #3 | 50 track-frame chỉ có ở bản anh; F1 lớp = 0,00 | Biển tròn nhìn thấy từ f0, cạnh ngắn của hộp 11,9 px ở f0 và 47,4 px ở f49 (trên ngưỡng 10 px); bản duong không có track | R-TRK-04 | Giữ biển, lấy track của anh (occluded f19–f25) |
+| 1 | clip_086 f0–f49 (rõ ở f0, f40, f49) | traffic_sign, anh #3 | 50 track-frame chỉ có ở bản anh; F1 lớp = 0,00 | Biển tròn nhìn thấy từ f0, cạnh ngắn của hộp 11,9 px ở f0 và 47,4 px ở f49 (trên ngưỡng 10 px); bản duong không có track | R-TRK-04 | Giữ biển, lấy track của anh; bật thêm occluded ở f18 (occluded f18–f25) |
 | 2 | clip_086 f0–f49 | road_curb, duong #3 | 50 track-frame chỉ có ở bản duong; F1 lớp = 0,67 | Lề bên trái, phía chiều ngược lại, chỉ bản duong gán | chưa có rule | Gán lề trái, lấy track của duong; guideline v0 chưa đổi, muốn thành quy tắc thì cần CR |
-| 3 | clip_086 f43–f49 | lane R1, anh #2 và duong #0 | 7 FP và 7 FN; lệch tới khoảng 42 px | Đường của duong #0 giữ nguyên toạ độ từ f34 đến f49 trong khi xe đã dịch; ở f49 đường của anh #2 đi qua đoạn vạch đứt, đường của duong #0 không | R-LANE-01 | Lấy lane R1 của anh (#2) |
+| 3 | clip_086 f43–f49 | lane R1, anh #2 và duong #0 | 7 FP và 7 FN; lệch tới khoảng 42 px | Đường của duong #0 giữ nguyên toạ độ từ f34 đến f49 trong khi xe đã dịch; ở f49 đường của anh #2 đi qua đoạn vạch đứt, đường của duong #0 không | R-LANE-01 | Lấy lane R1 của anh (#2); cờ occluded chỉnh thành f37–f44 |
 
 Hai track khớp nhau (lane L1, lề phải): team-gold lấy hình và cờ occluded của duong.
